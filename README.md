@@ -98,4 +98,4 @@ The PCB is designed and the simulation works. The next step is ordering the part
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
